@@ -1,0 +1,4 @@
+.resume-preview-link{display:block;position:relative;width:min(100%,520px);background:#fff;border:1px solid #bbb;text-decoration:none;overflow:hidden}
+.resume-preview-link img{display:block;width:100%;height:420px;object-fit:contain;background:#fff}
+.resume-preview-link span{display:block;padding:10px 14px;background:#1e1e1e;color:#fff;text-align:center}
+@media(max-width:560px){.resume-preview-link img{height:360px}}
