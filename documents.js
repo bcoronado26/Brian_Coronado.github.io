@@ -1,6 +1,5 @@
 (() => {
   const docs = [
-    ["TED 407 Interactive Methods Notebook", "Interactive methods presentation notebook", "documents/ted-407-interactive-methods-notebook.pdf"],
     ["Critical Media Literacy Project", "Presentation document", "documents/critical-media-literacy-project.pdf"],
     ["Vlog 2 Literacy Theories in the Classroom", "Literacy theories presentation", "documents/vlog-2-literacy-theories.pdf"],
     ["Vlog 3 Literacy Lesson STEM Challenge", "Literacy lesson and STEM challenge presentation", "documents/vlog-3-literacy-lesson-stem-challenge.pdf"],
